@@ -1,0 +1,254 @@
+[
+  {
+    "id": "html-css",
+    "name": "HTML & CSS",
+    "category": "web",
+    "aliases": ["html", "css", "html5", "css3", "tailwind", "tailwindcss", "flexbox", "css grid", "responsive design"]
+  },
+  {
+    "id": "javascript",
+    "name": "JavaScript",
+    "category": "web",
+    "aliases": ["js", "es6", "ecmascript", "vanilla js", "dom manipulation"]
+  },
+  {
+    "id": "typescript",
+    "name": "TypeScript",
+    "category": "web",
+    "aliases": ["ts", "typed javascript"]
+  },
+  {
+    "id": "react",
+    "name": "React",
+    "category": "web",
+    "aliases": ["reactjs", "react.js", "jsx", "react hooks"]
+  },
+  {
+    "id": "nextjs",
+    "name": "Next.js",
+    "category": "web",
+    "aliases": ["next", "next.js", "app router"]
+  },
+  {
+    "id": "nodejs",
+    "name": "Node.js",
+    "category": "backend",
+    "aliases": ["node", "node.js", "npm"]
+  },
+  {
+    "id": "express",
+    "name": "Express",
+    "category": "backend",
+    "aliases": ["expressjs", "express.js", "fastify"]
+  },
+  {
+    "id": "rest-api",
+    "name": "REST APIs",
+    "category": "backend",
+    "aliases": ["rest", "restful", "api design", "http apis", "json api"]
+  },
+  {
+    "id": "graphql",
+    "name": "GraphQL",
+    "category": "backend",
+    "aliases": ["apollo", "graphql api"]
+  },
+  {
+    "id": "sql",
+    "name": "SQL",
+    "category": "data",
+    "aliases": ["postgres", "postgresql", "mysql", "sqlite", "rdbms", "relational databases"]
+  },
+  {
+    "id": "mongodb",
+    "name": "MongoDB",
+    "category": "backend",
+    "aliases": ["mongo", "nosql", "mongoose"]
+  },
+  {
+    "id": "git",
+    "name": "Git & Version Control",
+    "category": "core",
+    "aliases": ["git", "github", "gitlab", "version control"]
+  },
+  {
+    "id": "testing",
+    "name": "Automated Testing",
+    "category": "core",
+    "aliases": ["unit testing", "jest", "vitest", "playwright", "cypress", "tdd"]
+  },
+  {
+    "id": "python",
+    "name": "Python",
+    "category": "data",
+    "aliases": ["py", "python3", "pip"]
+  },
+  {
+    "id": "pandas",
+    "name": "Pandas",
+    "category": "data",
+    "aliases": ["dataframes", "data wrangling", "data cleaning"]
+  },
+  {
+    "id": "numpy",
+    "name": "NumPy",
+    "category": "data",
+    "aliases": ["numerical python", "ndarrays"]
+  },
+  {
+    "id": "data-viz",
+    "name": "Data Visualization",
+    "category": "data",
+    "aliases": ["matplotlib", "seaborn", "plotly", "tableau", "power bi", "dashboards"]
+  },
+  {
+    "id": "statistics",
+    "name": "Statistics & Probability",
+    "category": "data",
+    "aliases": ["stats", "probability", "hypothesis testing", "a/b testing", "regression"]
+  },
+  {
+    "id": "excel",
+    "name": "Spreadsheets & Excel",
+    "category": "data",
+    "aliases": ["excel", "google sheets", "spreadsheets", "pivot tables"]
+  },
+  {
+    "id": "machine-learning",
+    "name": "Machine Learning",
+    "category": "ai",
+    "aliases": ["ml", "supervised learning", "unsupervised learning", "model evaluation"]
+  },
+  {
+    "id": "deep-learning",
+    "name": "Deep Learning",
+    "category": "ai",
+    "aliases": ["dl", "neural networks", "pytorch", "tensorflow", "keras"]
+  },
+  {
+    "id": "scikit-learn",
+    "name": "scikit-learn",
+    "category": "ai",
+    "aliases": ["sklearn", "scikit learn"]
+  },
+  {
+    "id": "figma",
+    "name": "Figma",
+    "category": "design",
+    "aliases": ["figma design", "auto layout", "ui design tool"]
+  },
+  {
+    "id": "ux-research",
+    "name": "UX Research",
+    "category": "design",
+    "aliases": ["user research", "usability testing", "user interviews", "journey mapping"]
+  },
+  {
+    "id": "wireframing",
+    "name": "Wireframing & Prototyping",
+    "category": "design",
+    "aliases": ["ui/ux", "wireframes", "prototyping", "user flows", "information architecture"]
+  },
+  {
+    "id": "design-systems",
+    "name": "Design Systems",
+    "category": "design",
+    "aliases": ["design tokens", "component library", "accessibility", "a11y", "wcag"]
+  },
+  {
+    "id": "linux",
+    "name": "Linux & Shell",
+    "category": "devops",
+    "aliases": ["linux", "bash", "shell scripting", "cli", "ubuntu"]
+  },
+  {
+    "id": "docker",
+    "name": "Docker & Containers",
+    "category": "devops",
+    "aliases": ["docker", "containers", "dockerfile", "docker compose", "k8s", "kubernetes"]
+  },
+  {
+    "id": "ci-cd",
+    "name": "CI/CD Pipelines",
+    "category": "devops",
+    "aliases": ["cicd", "ci/cd", "github actions", "jenkins", "build automation"]
+  },
+  {
+    "id": "cloud-basics",
+    "name": "Cloud Fundamentals",
+    "category": "devops",
+    "aliases": ["aws", "gcp", "azure", "cloud", "s3", "ec2", "serverless"]
+  },
+  {
+    "id": "networking",
+    "name": "Computer Networking",
+    "category": "security",
+    "aliases": ["tcp/ip", "dns", "http", "https", "tls", "firewalls", "vpn"]
+  },
+  {
+    "id": "security-basics",
+    "name": "Security Fundamentals",
+    "category": "security",
+    "aliases": ["infosec", "cybersecurity", "threat modeling", "encryption", "iam"]
+  },
+  {
+    "id": "owasp",
+    "name": "OWASP & AppSec",
+    "category": "security",
+    "aliases": ["owasp top 10", "xss", "sql injection", "csrf", "appsec", "vulnerability assessment"]
+  },
+  {
+    "id": "dsa",
+    "name": "Data Structures & Algorithms",
+    "category": "core",
+    "aliases": ["algorithms", "data structures", "leetcode", "big o"]
+  },
+  {
+    "id": "system-design",
+    "name": "System Design",
+    "category": "backend",
+    "aliases": ["architecture", "scalability", "caching", "load balancing"]
+  },
+  {
+    "id": "java",
+    "name": "Java",
+    "category": "backend",
+    "aliases": ["spring", "spring boot", "jvm"]
+  },
+  {
+    "id": "cpp",
+    "name": "C++",
+    "category": "core",
+    "aliases": ["c++", "cplusplus", "stl"]
+  },
+  {
+    "id": "flutter",
+    "name": "Flutter",
+    "category": "mobile",
+    "aliases": ["dart", "flutter sdk", "cross-platform mobile"]
+  },
+  {
+    "id": "android",
+    "name": "Android Development",
+    "category": "mobile",
+    "aliases": ["kotlin", "jetpack compose", "android studio"]
+  },
+  {
+    "id": "communication",
+    "name": "Technical Communication",
+    "category": "core",
+    "aliases": ["documentation", "presentation", "stakeholder communication", "soft skills"]
+  },
+  {
+    "id": "problem-solving",
+    "name": "Analytical Problem Solving",
+    "category": "core",
+    "aliases": ["debugging", "root cause analysis", "critical thinking", "troubleshooting"]
+  },
+  {
+    "id": "agile",
+    "name": "Agile & Collaboration",
+    "category": "core",
+    "aliases": ["scrum", "kanban", "sprint planning", "code review"]
+  }
+]

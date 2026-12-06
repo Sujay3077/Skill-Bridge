@@ -1,0 +1,234 @@
+{
+  "demoProfile": {
+    "name": "Aarav",
+    "interests": ["Web", "Design"],
+    "skills": [
+      { "text": "HTML/CSS", "level": 2 },
+      { "text": "JavaScript", "level": 2 },
+      { "text": "Git", "level": 1 },
+      { "text": "Figma", "level": 1 }
+    ],
+    "goal": "Build production-ready frontend apps and qualify for a student web developer internship.",
+    "weeks": 8,
+    "hoursPerWeek": 10
+  },
+  "demoRecommend": {
+    "recommendations": [
+      {
+        "roleId": "frontend-dev",
+        "fitLabel": "Strong",
+        "fitReasons": [
+          "Directly aligns with your Web and Design interests and frontend internship goal.",
+          "Your level-2 HTML/CSS and JavaScript foundation already covers two core requirements.",
+          "Your Figma familiarity translates smoothly into component implementation and UI polish."
+        ],
+        "watchOuts": [
+          "React, TypeScript, and automated testing are currently missing and need focused practice.",
+          "JavaScript (level 2 -> 3) and Git (level 1 -> 2) need intermediate workflows to reach internship readiness."
+        ]
+      },
+      {
+        "roleId": "fullstack-dev",
+        "fitLabel": "Good",
+        "fitReasons": [
+          "Builds on your Web interest plus HTML/CSS, JavaScript, and Git starting skills.",
+          "Shares React, TypeScript, Next.js, and REST APIs with your frontend path while adding backend scope."
+        ],
+        "watchOuts": [
+          "Adds Node.js, SQL, and Docker requirements on top of your frontend gaps within 8 weeks.",
+          "Tighter fit inside 10 hrs/week compared to specializing in Frontend Developer first."
+        ]
+      },
+      {
+        "roleId": "ui-ux-designer",
+        "fitLabel": "Good",
+        "fitReasons": [
+          "Connects your Design interest and level-1 Figma skill directly to user flows and design systems.",
+          "Your level-2 HTML/CSS knowledge already satisfies the engineering-handoff CSS requirement."
+        ],
+        "watchOuts": [
+          "Requires dedicated UX research, wireframing, and design-system case studies rather than coding.",
+          "Moves away from building production frontend web apps if your priority is a coding internship."
+        ]
+      }
+    ],
+    "normalizedSkills": [
+      { "skillId": "html-css", "level": 2 },
+      { "skillId": "javascript", "level": 2 },
+      { "skillId": "git", "level": 1 },
+      { "skillId": "figma", "level": 1 }
+    ]
+  },
+  "demoRoadmapRoleId": "frontend-dev",
+  "demoRoadmap": {
+    "summary": "An 8-week, 10 hr/week roadmap tailored to Aarav's HTML/CSS and JavaScript base. It deepens Git and asynchronous JavaScript, systematically closes core TypeScript, React, Next.js, REST API, and testing gaps, and culminates in three portfolio projects ready for student frontend internship applications.",
+    "weeks": [
+      {
+        "week": 1,
+        "goal": "Level up JavaScript internals & Git branching workflows",
+        "skillsFocus": ["javascript", "git", "html-css"],
+        "tasks": [
+          "Practice ES6+ array transforms, closures, Promises, and async/await edge cases.",
+          "Build a responsive accessible component gallery implementing semantic HTML and CSS Grid/Flexbox polish.",
+          "Run a feature-branch Git workflow with clean commits, pull requests, and merge conflict resolution."
+        ],
+        "hours": 9,
+        "deliverable": "Responsive UI pattern library repo with documented Git PR history."
+      },
+      {
+        "week": 2,
+        "goal": "Master TypeScript fundamentals for safe frontend code",
+        "skillsFocus": ["typescript", "javascript"],
+        "tasks": [
+          "Learn interfaces, union types, generics, and type narrowing in strict TypeScript mode.",
+          "Refactor two existing vanilla JavaScript utilities into strictly typed TypeScript modules.",
+          "Configure tsconfig strict flags and eliminate implicit any errors across exercises."
+        ],
+        "hours": 9,
+        "deliverable": "Typed DOM & state helper library passing strict tsc checks with zero errors."
+      },
+      {
+        "week": 3,
+        "goal": "Build React components, props, and interactive state flows",
+        "skillsFocus": ["react", "typescript", "html-css"],
+        "tasks": [
+          "Create reusable React components with TypeScript prop interfaces and clean composition.",
+          "Implement controlled multi-step forms, filtering, and keyboard-accessible focus states.",
+          "Understand render cycles, derived state, and avoiding redundant effects."
+        ],
+        "hours": 10,
+        "deliverable": "Interactive multi-view React workspace with typed form validation."
+      },
+      {
+        "week": 4,
+        "goal": "Connect React interfaces to REST APIs & async states",
+        "skillsFocus": ["rest-api", "react", "typescript"],
+        "tasks": [
+          "Fetch JSON from public REST APIs with AbortController cancellation and typed response parsing.",
+          "Design explicit loading skeletons, empty states, and retryable error banners.",
+          "Translate Figma spacing and color tokens into clean Tailwind UI components."
+        ],
+        "hours": 10,
+        "deliverable": "API-connected React dashboard featuring debounced search and error recovery."
+      },
+      {
+        "week": 5,
+        "goal": "Learn Next.js App Router, layouts, and server/client boundaries",
+        "skillsFocus": ["nextjs", "react", "typescript"],
+        "tasks": [
+          "Structure shared layouts, nested dynamic routes, and loading/not-found boundaries in Next.js App Router.",
+          "Separate Server Components from interactive Client Components cleanly.",
+          "Build a lightweight API Route Handler with schema validation for form submissions."
+        ],
+        "hours": 10,
+        "deliverable": "Multi-route Next.js application with dynamic pages and validated route handlers."
+      },
+      {
+        "week": 6,
+        "goal": "Add automated unit & component tests for reliability",
+        "skillsFocus": ["testing", "react", "typescript"],
+        "tasks": [
+          "Write unit tests for state helpers and validation functions.",
+          "Write component tests covering user clicks, keyboard input, and error states.",
+          "Verify build, lint, and test scripts pass cleanly before opening a PR."
+        ],
+        "hours": 9,
+        "deliverable": "Test suite covering core utilities and interactive UI flows."
+      },
+      {
+        "week": 7,
+        "goal": "Ship capstone frontend app with Figma design-to-code fidelity",
+        "skillsFocus": ["nextjs", "react", "rest-api", "testing"],
+        "tasks": [
+          "Implement end-to-end user flow from Figma wireframe to accessible Next.js interface.",
+          "Audit mobile breakpoints (375px) and keyboard tab navigation across all pages.",
+          "Add integration tests and finalize clean state persistence."
+        ],
+        "hours": 10,
+        "deliverable": "Feature-complete Capstone repository deployed cleanly with passing tests."
+      },
+      {
+        "week": 8,
+        "goal": "Polish engineering documentation & internship readiness",
+        "skillsFocus": ["communication", "git", "testing"],
+        "tasks": [
+          "Write concise architecture READMEs, setup steps, and tradeoff notes for top projects.",
+          "Practice 5-minute walkthrough explanations of React state and TypeScript choices.",
+          "Run a final Git cleanup pass tagging clean releases for portfolio review."
+        ],
+        "hours": 8,
+        "deliverable": "Three documented repositories with clear README case studies ready for internship applications."
+      }
+    ],
+    "projects": [
+      {
+        "title": "Accessible Component & Theme Workbench",
+        "difficulty": "beginner",
+        "skillsCovered": ["html-css", "javascript", "git"],
+        "description": "Build a keyboard-navigable showcase of cards, tabs, badges, and responsive forms translating Figma tokens into clean CSS.",
+        "outcome": "Proves strong layout fundamentals, semantic HTML, and clean Git commit hygiene."
+      },
+      {
+        "title": "Typed API Explorer & Issue Board",
+        "difficulty": "intermediate",
+        "skillsCovered": ["react", "typescript", "rest-api", "testing"],
+        "description": "Create a filterable React + TypeScript tracker fetching live JSON endpoints with AbortController handling, empty states, and component tests.",
+        "outcome": "Demonstrates production async UI states, strict TypeScript modeling, and reliable tests."
+      },
+      {
+        "title": "Campus Internship & Project Portfolio Hub",
+        "difficulty": "capstone",
+        "skillsCovered": ["nextjs", "react", "typescript", "rest-api", "communication"],
+        "description": "Ship a Next.js App Router portal combining dynamic project case-study pages, validated API filtering, responsive mobile navigation, and documented tradeoffs.",
+        "outcome": "Flagship full frontend portfolio artifact built to discuss in internship technical interviews."
+      }
+    ],
+    "resources": [
+      {
+        "skillId": "javascript",
+        "type": "docs",
+        "searchKeyword": "MDN JavaScript async await fetch AbortController guide"
+      },
+      {
+        "skillId": "typescript",
+        "type": "docs",
+        "searchKeyword": "TypeScript Handbook Everyday Types and React TypeScript Cheatsheet"
+      },
+      {
+        "skillId": "react",
+        "type": "docs",
+        "searchKeyword": "React dev official tutorial thinking in React state management"
+      },
+      {
+        "skillId": "nextjs",
+        "type": "docs",
+        "searchKeyword": "Next.js App Router official docs Server Client components routing"
+      },
+      {
+        "skillId": "rest-api",
+        "type": "practice",
+        "searchKeyword": "Frontend REST API error handling loading skeleton states React exercise"
+      },
+      {
+        "skillId": "testing",
+        "type": "course",
+        "searchKeyword": "Vitest React Testing Library user-event component testing tutorial"
+      },
+      {
+        "skillId": "git",
+        "type": "practice",
+        "searchKeyword": "Learn Git Branching interactive pull request workflow practice"
+      },
+      {
+        "skillId": "communication",
+        "type": "video",
+        "searchKeyword": "How to write clear engineering README frontend portfolio walkthrough tips"
+      }
+    ],
+    "assumptions": [
+      "Assumes 10 focused study hours per week across 8 weeks with reliable computer and browser access.",
+      "Prioritizes Frontend Developer gaps first rather than spreading hours across backend databases.",
+      "Readiness progress depends on completing coding deliverables and testing them yourself rather than passive video watching."
+    ]
+  }
+}

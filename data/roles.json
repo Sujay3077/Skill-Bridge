@@ -1,0 +1,181 @@
+[
+  {
+    "id": "frontend-dev",
+    "title": "Frontend Developer",
+    "tagline": "Craft accessible, responsive, interactive browser experiences.",
+    "summary": "Build modern web interfaces using semantic HTML/CSS, JavaScript, TypeScript, React, and Next.js with reliable state management and component tests.",
+    "tags": ["Web", "Design", "Frontend"],
+    "typicalWork": [
+      "Build responsive UI components and multi-step forms",
+      "Connect browser interfaces to REST APIs with clean loading and error states",
+      "Write unit and integration tests for key user journeys"
+    ],
+    "requiredSkills": [
+      { "skillId": "html-css", "level": 2, "weight": 3 },
+      { "skillId": "javascript", "level": 3, "weight": 3 },
+      { "skillId": "react", "level": 2, "weight": 3 },
+      { "skillId": "typescript", "level": 2, "weight": 3 },
+      { "skillId": "nextjs", "level": 2, "weight": 2 },
+      { "skillId": "rest-api", "level": 2, "weight": 2 },
+      { "skillId": "testing", "level": 2, "weight": 2 },
+      { "skillId": "git", "level": 2, "weight": 2 },
+      { "skillId": "communication", "level": 2, "weight": 1 }
+    ]
+  },
+  {
+    "id": "backend-dev",
+    "title": "Backend Developer",
+    "tagline": "Design reliable APIs, databases, and server-side services.",
+    "summary": "Build fast, well-structured APIs, relational and document schemas, authentication flows, and containerized services that power applications.",
+    "tags": ["Web", "Backend", "Cloud", "Systems"],
+    "typicalWork": [
+      "Design REST endpoints, input validation, and database schemas",
+      "Debug performance bottlenecks and write integration tests",
+      "Package services with Docker and maintain clear API docs"
+    ],
+    "requiredSkills": [
+      { "skillId": "nodejs", "level": 2, "weight": 3 },
+      { "skillId": "rest-api", "level": 3, "weight": 3 },
+      { "skillId": "sql", "level": 2, "weight": 3 },
+      { "skillId": "express", "level": 2, "weight": 2 },
+      { "skillId": "typescript", "level": 2, "weight": 2 },
+      { "skillId": "mongodb", "level": 1, "weight": 1 },
+      { "skillId": "docker", "level": 2, "weight": 2 },
+      { "skillId": "testing", "level": 2, "weight": 2 },
+      { "skillId": "system-design", "level": 2, "weight": 2 }
+    ]
+  },
+  {
+    "id": "fullstack-dev",
+    "title": "Full-Stack Developer",
+    "tagline": "Own product features from UI polish down to database queries.",
+    "summary": "Bridge frontend React/Next.js interfaces and backend Node.js/SQL APIs to ship complete features end-to-end.",
+    "tags": ["Web", "Backend", "Cloud"],
+    "typicalWork": [
+      "Build full-stack routes combining React UI and server API handlers",
+      "Model application data in SQL and validate payloads end-to-end",
+      "Collaborate through Git pull requests and containerize local builds"
+    ],
+    "requiredSkills": [
+      { "skillId": "javascript", "level": 3, "weight": 3 },
+      { "skillId": "typescript", "level": 2, "weight": 3 },
+      { "skillId": "react", "level": 2, "weight": 3 },
+      { "skillId": "nextjs", "level": 2, "weight": 2 },
+      { "skillId": "nodejs", "level": 2, "weight": 2 },
+      { "skillId": "sql", "level": 2, "weight": 2 },
+      { "skillId": "rest-api", "level": 2, "weight": 2 },
+      { "skillId": "git", "level": 2, "weight": 2 },
+      { "skillId": "docker", "level": 1, "weight": 1 }
+    ]
+  },
+  {
+    "id": "data-analyst",
+    "title": "Data Analyst",
+    "tagline": "Turn messy datasets into clear metrics and decision-ready visuals.",
+    "summary": "Query relational databases, clean tabular datasets with Python and spreadsheets, apply sound statistics, and communicate findings clearly.",
+    "tags": ["Data", "AI"],
+    "typicalWork": [
+      "Write SQL aggregations and joins to measure product metrics",
+      "Clean and analyze CSV/database exports in Pandas and Excel",
+      "Build clear charts and concise stakeholder readouts"
+    ],
+    "requiredSkills": [
+      { "skillId": "sql", "level": 3, "weight": 3 },
+      { "skillId": "excel", "level": 3, "weight": 3 },
+      { "skillId": "data-viz", "level": 2, "weight": 3 },
+      { "skillId": "python", "level": 2, "weight": 2 },
+      { "skillId": "pandas", "level": 2, "weight": 2 },
+      { "skillId": "statistics", "level": 2, "weight": 2 },
+      { "skillId": "communication", "level": 2, "weight": 2 },
+      { "skillId": "problem-solving", "level": 2, "weight": 1 }
+    ]
+  },
+  {
+    "id": "ml-engineer",
+    "title": "Machine Learning Engineer",
+    "tagline": "Train, evaluate, and ship practical predictive and AI models.",
+    "summary": "Prepare structured datasets, train baseline and neural models with Python and scikit-learn, and package reproducible ML pipelines.",
+    "tags": ["AI", "Data", "Backend"],
+    "typicalWork": [
+      "Build reproducible training and cross-validation pipelines in Python",
+      "Compare baseline scikit-learn models against neural architectures",
+      "Track metrics rigorously and package inference endpoints with Docker"
+    ],
+    "requiredSkills": [
+      { "skillId": "python", "level": 3, "weight": 3 },
+      { "skillId": "machine-learning", "level": 3, "weight": 3 },
+      { "skillId": "scikit-learn", "level": 2, "weight": 3 },
+      { "skillId": "pandas", "level": 2, "weight": 2 },
+      { "skillId": "numpy", "level": 2, "weight": 2 },
+      { "skillId": "statistics", "level": 2, "weight": 2 },
+      { "skillId": "deep-learning", "level": 2, "weight": 2 },
+      { "skillId": "docker", "level": 1, "weight": 1 },
+      { "skillId": "git", "level": 2, "weight": 1 }
+    ]
+  },
+  {
+    "id": "ui-ux-designer",
+    "title": "UI/UX Designer",
+    "tagline": "Shape intuitive user flows, prototypes, and accessible systems.",
+    "summary": "Conduct lightweight user research, map flows and wireframes in Figma, and maintain accessible design systems that hand off cleanly to engineering.",
+    "tags": ["Design", "Web", "Mobile"],
+    "typicalWork": [
+      "Run usability checks and translate findings into clear user flows",
+      "Build interactive Figma prototypes and reusable component tokens",
+      "Partner with frontend engineers on responsive layout and accessibility"
+    ],
+    "requiredSkills": [
+      { "skillId": "figma", "level": 3, "weight": 3 },
+      { "skillId": "ux-research", "level": 2, "weight": 3 },
+      { "skillId": "wireframing", "level": 3, "weight": 3 },
+      { "skillId": "design-systems", "level": 2, "weight": 2 },
+      { "skillId": "html-css", "level": 1, "weight": 2 },
+      { "skillId": "communication", "level": 3, "weight": 2 },
+      { "skillId": "problem-solving", "level": 2, "weight": 1 }
+    ]
+  },
+  {
+    "id": "devops-engineer",
+    "title": "DevOps Engineer",
+    "tagline": "Automate builds, containers, and reliable cloud deployments.",
+    "summary": "Maintain Linux environments, containerize workloads with Docker, automate CI/CD pipelines, and configure cloud and network fundamentals safely.",
+    "tags": ["Cloud", "Systems", "Backend", "Security"],
+    "typicalWork": [
+      "Write CI/CD workflows that test, build, and deploy services",
+      "Containerize applications and troubleshoot Linux/network issues",
+      "Apply least-privilege IAM and basic cloud monitoring"
+    ],
+    "requiredSkills": [
+      { "skillId": "linux", "level": 3, "weight": 3 },
+      { "skillId": "docker", "level": 3, "weight": 3 },
+      { "skillId": "ci-cd", "level": 2, "weight": 3 },
+      { "skillId": "cloud-basics", "level": 2, "weight": 3 },
+      { "skillId": "networking", "level": 2, "weight": 2 },
+      { "skillId": "git", "level": 2, "weight": 2 },
+      { "skillId": "python", "level": 2, "weight": 1 },
+      { "skillId": "security-basics", "level": 2, "weight": 2 }
+    ]
+  },
+  {
+    "id": "cybersecurity-analyst",
+    "title": "Cybersecurity Analyst",
+    "tagline": "Audit web apps, networks, and cloud setups against real threats.",
+    "summary": "Analyze network traffic, assess web applications against OWASP risks, harden Linux and cloud configurations, and document clear remediation steps.",
+    "tags": ["Security", "Systems", "Cloud"],
+    "typicalWork": [
+      "Inspect HTTP/TLS traffic, firewall rules, and authentication logs",
+      "Test applications for common OWASP vulnerabilities and misconfigurations",
+      "Write clear triage notes and remediation checklists for engineering teams"
+    ],
+    "requiredSkills": [
+      { "skillId": "security-basics", "level": 3, "weight": 3 },
+      { "skillId": "networking", "level": 3, "weight": 3 },
+      { "skillId": "linux", "level": 2, "weight": 3 },
+      { "skillId": "owasp", "level": 2, "weight": 3 },
+      { "skillId": "python", "level": 1, "weight": 2 },
+      { "skillId": "cloud-basics", "level": 2, "weight": 2 },
+      { "skillId": "problem-solving", "level": 2, "weight": 2 },
+      { "skillId": "communication", "level": 2, "weight": 1 }
+    ]
+  }
+]
